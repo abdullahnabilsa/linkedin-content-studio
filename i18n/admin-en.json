@@ -1,0 +1,149 @@
+{
+  "admin": {
+    "topbar": {
+      "title": "Admin Dashboard"
+    },
+    "nav": {
+      "dashboard": "Dashboard",
+      "users": "Users",
+      "apiKeys": "API Keys",
+      "models": "Models",
+      "personas": "Personas",
+      "categories": "Categories",
+      "inviteCodes": "Invite Codes",
+      "notifications": "Notifications",
+      "settings": "Settings",
+      "backToChat": "Back to Chat"
+    },
+    "common": {
+      "cancel": "Cancel",
+      "save": "Save",
+      "confirm": "Confirm"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "loading": "Loading stats...",
+      "totalUsers": "Total Users",
+      "premiumUsers": "Premium Users",
+      "activeToday": "Active Today",
+      "totalPosts": "Total Posts",
+      "topPersonas": "Top Personas",
+      "recentUsers": "Recent Users",
+      "recentNotifications": "Recent Notifications",
+      "viewAll": "View All",
+      "noPersonas": "No personas yet",
+      "noUsers": "No users",
+      "noNotifications": "No notifications"
+    },
+    "users": {
+      "title": "User Management",
+      "subtitle": "View and manage all user accounts",
+      "searchPlaceholder": "Search by name or email...",
+      "role": {
+        "all": "All",
+        "admin": "Admin",
+        "premium": "Premium",
+        "free": "Free"
+      },
+      "col": {
+        "user": "User",
+        "role": "Role",
+        "joined": "Joined",
+        "status": "Status",
+        "conversations": "Conversations",
+        "messages": "Messages",
+        "actions": "Actions"
+      },
+      "active": "Active",
+      "banned": "Banned",
+      "empty": "No users found",
+      "showing": "Showing {from}-{to} of {total}",
+      "action": {
+        "upgradePremium": "Upgrade to Premium",
+        "downgradeFree": "Downgrade to Free",
+        "downgradeTitle": "Downgrade User",
+        "downgradeDesc": "Are you sure you want to downgrade {email} to the free plan?",
+        "makeAdmin": "Make Admin",
+        "makeAdminTitle": "Make Admin",
+        "makeAdminDesc": "Are you sure you want to grant admin privileges to {email}?",
+        "removeAdmin": "Remove Admin",
+        "removeAdminTitle": "Remove Admin",
+        "removeAdminDesc": "Are you sure you want to remove admin privileges from {email}?",
+        "ban": "Ban User",
+        "banTitle": "Ban User",
+        "banDesc": "Are you sure you want to ban {email}? They will lose access to the platform.",
+        "unban": "Unban",
+        "unbanTitle": "Unban User",
+        "unbanDesc": "Are you sure you want to unban {email}?",
+        "delete": "Delete",
+        "deleteTitle": "Delete User",
+        "deleteDesc": "Are you sure you want to permanently delete {email}? All their data will be removed. This cannot be undone."
+      },
+      "upgrade": {
+        "title": "Upgrade to Premium",
+        "forUser": "Upgrading {email}",
+        "relative": "Relative Days",
+        "fixed": "Fixed Dates",
+        "days": "Number of days",
+        "start": "Start Date",
+        "end": "End Date",
+        "confirm": "Upgrade"
+      }
+    },
+    "apiKeys": {
+      "title": "Public API Keys",
+      "subtitle": "Manage AI API keys available to all users",
+      "add": "Add Key",
+      "addTitle": "Add New API Key",
+      "edit": "Edit Key",
+      "empty": "No API keys yet",
+      "emptyDesc": "Add at least one API key to enable AI chat",
+      "active": "Active",
+      "inactive": "Inactive",
+      "col": {
+        "platform": "Platform",
+        "label": "Label",
+        "status": "Status",
+        "models": "Models",
+        "created": "Created",
+        "actions": "Actions"
+      },
+      "form": {
+        "platform": "Platform",
+        "platformPlaceholder": "Select a platform",
+        "label": "Label",
+        "labelPlaceholder": "e.g. Main OpenRouter Key",
+        "key": "API Key",
+        "keyOptional": "leave empty to keep current key",
+        "keyReplacePlaceholder": "Enter new key to replace current..."
+      },
+      "deleteTitle": "Delete API Key",
+      "deleteDesc": "Are you sure you want to delete \"{label}\"? All associated models will also be deleted."
+    },
+    "models": {
+      "title": "Model Management",
+      "subtitle": "Add and manage AI models for each API key",
+      "modelsCount": "models",
+      "noKeys": "No API keys",
+      "noKeysDesc": "Add an API key first from the API Keys page",
+      "noModels": "No models for this key",
+      "addModel": "Add Model",
+      "addTitle": "Add New Model",
+      "editTitle": "Edit Model",
+      "col": {
+        "name": "Display Name",
+        "modelId": "Model ID",
+        "status": "Status",
+        "order": "Order",
+        "actions": "Actions"
+      },
+      "form": {
+        "modelId": "Model ID",
+        "displayName": "Display Name",
+        "sortOrder": "Sort Order"
+      },
+      "deleteTitle": "Delete Model",
+      "deleteDesc": "Are you sure you want to delete \"{name}\"?"
+    }
+  }
+}

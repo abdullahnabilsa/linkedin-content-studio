@@ -1,0 +1,149 @@
+{
+  "admin": {
+    "topbar": {
+      "title": "لوحة التحكم"
+    },
+    "nav": {
+      "dashboard": "الرئيسية",
+      "users": "المستخدمون",
+      "apiKeys": "مفاتيح API",
+      "models": "النماذج",
+      "personas": "الشخصيات",
+      "categories": "التصنيفات",
+      "inviteCodes": "أكواد الدعوة",
+      "notifications": "الإشعارات",
+      "settings": "الإعدادات",
+      "backToChat": "العودة للمحادثة"
+    },
+    "common": {
+      "cancel": "إلغاء",
+      "save": "حفظ",
+      "confirm": "تأكيد"
+    },
+    "dashboard": {
+      "title": "لوحة التحكم",
+      "loading": "جارٍ تحميل الإحصائيات...",
+      "totalUsers": "إجمالي المستخدمين",
+      "premiumUsers": "المستخدمون المميزون",
+      "activeToday": "نشطون اليوم",
+      "totalPosts": "إجمالي المنشورات",
+      "topPersonas": "أكثر الشخصيات استخداماً",
+      "recentUsers": "آخر المسجلين",
+      "recentNotifications": "آخر الإشعارات",
+      "viewAll": "عرض الكل",
+      "noPersonas": "لا توجد شخصيات بعد",
+      "noUsers": "لا يوجد مستخدمون",
+      "noNotifications": "لا توجد إشعارات"
+    },
+    "users": {
+      "title": "إدارة المستخدمين",
+      "subtitle": "عرض وإدارة جميع حسابات المستخدمين",
+      "searchPlaceholder": "البحث بالاسم أو البريد...",
+      "role": {
+        "all": "الكل",
+        "admin": "مشرف",
+        "premium": "مميز",
+        "free": "مجاني"
+      },
+      "col": {
+        "user": "المستخدم",
+        "role": "النوع",
+        "joined": "تاريخ الانضمام",
+        "status": "الحالة",
+        "conversations": "المحادثات",
+        "messages": "الرسائل",
+        "actions": "إجراءات"
+      },
+      "active": "نشط",
+      "banned": "محظور",
+      "empty": "لا يوجد مستخدمون",
+      "showing": "عرض {from}-{to} من {total}",
+      "action": {
+        "upgradePremium": "ترقية إلى مميز",
+        "downgradeFree": "تخفيض إلى مجاني",
+        "downgradeTitle": "تخفيض المستخدم",
+        "downgradeDesc": "هل تريد تخفيض {email} إلى الخطة المجانية؟",
+        "makeAdmin": "ترقية إلى مشرف",
+        "makeAdminTitle": "ترقية إلى مشرف",
+        "makeAdminDesc": "هل تريد منح {email} صلاحيات المشرف؟",
+        "removeAdmin": "إزالة صلاحية المشرف",
+        "removeAdminTitle": "إزالة المشرف",
+        "removeAdminDesc": "هل تريد إزالة صلاحيات المشرف من {email}؟",
+        "ban": "حظر",
+        "banTitle": "حظر المستخدم",
+        "banDesc": "هل تريد حظر {email}؟ لن يتمكن من الوصول للمنصة.",
+        "unban": "إلغاء الحظر",
+        "unbanTitle": "إلغاء الحظر",
+        "unbanDesc": "هل تريد إلغاء حظر {email}؟",
+        "delete": "حذف نهائي",
+        "deleteTitle": "حذف المستخدم",
+        "deleteDesc": "هل تريد حذف {email} نهائياً؟ سيتم حذف جميع بياناته. هذا الإجراء لا يمكن التراجع عنه."
+      },
+      "upgrade": {
+        "title": "ترقية إلى مميز",
+        "forUser": "ترقية {email}",
+        "relative": "أيام نسبية",
+        "fixed": "تواريخ محددة",
+        "days": "عدد الأيام",
+        "start": "تاريخ البدء",
+        "end": "تاريخ الانتهاء",
+        "confirm": "ترقية"
+      }
+    },
+    "apiKeys": {
+      "title": "مفاتيح API العامة",
+      "subtitle": "إدارة مفاتيح الذكاء الاصطناعي المتاحة لجميع المستخدمين",
+      "add": "إضافة مفتاح",
+      "addTitle": "إضافة مفتاح API جديد",
+      "edit": "تعديل المفتاح",
+      "empty": "لا توجد مفاتيح API",
+      "emptyDesc": "أضف مفتاح API واحداً على الأقل لتفعيل المحادثات",
+      "active": "نشط",
+      "inactive": "معطل",
+      "col": {
+        "platform": "المنصة",
+        "label": "التسمية",
+        "status": "الحالة",
+        "models": "النماذج",
+        "created": "تاريخ الإنشاء",
+        "actions": "إجراءات"
+      },
+      "form": {
+        "platform": "المنصة",
+        "platformPlaceholder": "اختر منصة",
+        "label": "التسمية",
+        "labelPlaceholder": "مثال: مفتاح OpenRouter الرئيسي",
+        "key": "مفتاح API",
+        "keyOptional": "اتركه فارغاً للإبقاء على المفتاح الحالي",
+        "keyReplacePlaceholder": "أدخل مفتاح جديد لاستبدال الحالي..."
+      },
+      "deleteTitle": "حذف مفتاح API",
+      "deleteDesc": "هل تريد حذف "{label}"؟ سيتم حذف جميع النماذج المرتبطة."
+    },
+    "models": {
+      "title": "إدارة النماذج",
+      "subtitle": "إضافة وتعديل نماذج الذكاء الاصطناعي لكل مفتاح API",
+      "modelsCount": "نماذج",
+      "noKeys": "لا توجد مفاتيح API",
+      "noKeysDesc": "أضف مفتاح API أولاً من صفحة المفاتيح",
+      "noModels": "لا توجد نماذج لهذا المفتاح",
+      "addModel": "إضافة نموذج",
+      "addTitle": "إضافة نموذج جديد",
+      "editTitle": "تعديل النموذج",
+      "col": {
+        "name": "اسم العرض",
+        "modelId": "معرف النموذج",
+        "status": "الحالة",
+        "order": "الترتيب",
+        "actions": "إجراءات"
+      },
+      "form": {
+        "modelId": "معرف النموذج",
+        "displayName": "اسم العرض",
+        "sortOrder": "ترتيب العرض"
+      },
+      "deleteTitle": "حذف النموذج",
+      "deleteDesc": "هل تريد حذف "{name}"؟"
+    }
+  }
+}
